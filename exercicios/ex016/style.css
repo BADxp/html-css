@@ -1,0 +1,43 @@
+@charset "UTF-8";
+.love__you{
+    margin: 0;
+    padding: 0;
+    background: #F538DC;
+    font-size: 20px;
+    font-family: 'love'; 
+    color: #5C4033;
+    overflow:auto
+} 
+
+*{
+    font-family: Arial, Helvetica, sans-serif ;
+    /*heigth: 100%;*/
+
+}
+body{
+    background-image: linear-gradient(to right, #260F07 ,#732F16 );
+}
+
+main{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px ;
+    width: 600px;
+    padding: 10px;
+    margin: auto;
+}
+p{
+    text-align: justify;
+}
+h1{
+    color: #D96A29;
+    text-align: center;
+    text-shadow: 1px 1px 1px black;
+
+}
+h2{
+    color: #F2C166;
+    text-shadow: 1px 1px 1px #260F07;
+
+
+}
